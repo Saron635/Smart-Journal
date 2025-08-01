@@ -1,0 +1,57 @@
+[
+  {
+    "category": "🧠 Self-Reflection Prompts",
+    "prompts": [
+      { "id": 1, "text": "What’s one thing you’re grateful for today?" },
+      { "id": 2, "text": "How are you really feeling right now?" },
+      { "id": 3, "text": "What’s one lesson you learned this week?" },
+      { "id": 4, "text": "What does your ideal day look like?" },
+      { "id": 5, "text": "Write a letter to your future self." },
+      { "id": 6, "text": "What’s something you wish others knew about you?" },
+      { "id": 7, "text": "What are your top 3 values in life?" },
+      { "id": 8, "text": "What does “success” mean to you?" },
+      { "id": 9, "text": "What habits are helping or hurting your growth?" },
+      { "id": 10, "text": "What do you need to let go of?" }
+    ]
+  },
+  {
+    "category": "💭 Creative/Imaginative Prompts",
+    "prompts": [
+      { "id": 11, "text": "Describe a world where your fear doesn’t exist." },
+      { "id": 12, "text": "If today was a movie, what would the title be?" },
+      { "id": 13, "text": "Rewrite a past regret with a happier ending." },
+      { "id": 14, "text": "If you had a superpower, how would you use it?" },
+      { "id": 15, "text": "Write a short story that starts with: “Everything changed when I opened that door…”" }
+    ]
+  },
+  {
+    "category": "💬 Emotional Awareness Prompts",
+    "prompts": [
+      { "id": 16, "text": "What emotion have you been avoiding? Why?" },
+      { "id": 17, "text": "When was the last time you cried — and what triggered it?" },
+      { "id": 18, "text": "Who in your life makes you feel safe? Why?" },
+      { "id": 19, "text": "What makes you feel proud of yourself?" },
+      { "id": 20, "text": "Describe a moment you felt truly at peace." }
+    ]
+  },
+  {
+    "category": "🔍 Life Direction & Goals",
+    "prompts": [
+      { "id": 21, "text": "What do you want to accomplish in the next 30 days?" },
+      { "id": 22, "text": "Where do you see yourself in 1 year? In 5 years?" },
+      { "id": 23, "text": "What’s stopping you from taking the next step?" },
+      { "id": 24, "text": "What’s one dream you’ve set aside that you want to revisit?" },
+      { "id": 25, "text": "If failure wasn’t a risk, what would you try?" }
+    ]
+  },
+  {
+    "category": "🌿 Daily Mindfulness Prompts",
+    "prompts": [
+      { "id": 26, "text": "Describe today using all five senses." },
+      { "id": 27, "text": "What was the best part of your day today?" },
+      { "id": 28, "text": "What’s something small that made you smile?" },
+      { "id": 29, "text": "What did you learn today — about yourself or the world?" },
+      { "id": 30, "text": "How did you take care of yourself today?" }
+    ]
+  }
+]
